@@ -31,6 +31,7 @@ public:
                 }
             }
             if(rot)day++;
+            else break;
         }
         return (count==0) ? day:-1;
     }
